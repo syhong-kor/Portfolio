@@ -1,0 +1,10 @@
+condition,method,n,near_recall_pct,echo_false_pct,near_snr_median_db,calibration_ms_p50
+fixed,raw,72,99.375,97.113,3.851,0.0
+fixed,hard_mute,72,12.848,8.762,0.321,0.0
+fixed,fixed_reference,72,98.34,72.942,10.074,3.069
+path_change,raw,72,99.375,97.105,4.061,0.0
+path_change,hard_mute,72,12.884,9.931,0.281,0.0
+path_change,fixed_reference,72,98.84,90.298,4.522,2.639
+nonlinear,raw,72,99.233,96.835,5.666,0.0
+nonlinear,hard_mute,72,12.812,9.426,0.315,0.0
+nonlinear,fixed_reference,72,98.287,73.005,10.451,2.655
