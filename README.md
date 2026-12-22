@@ -26,6 +26,7 @@ Project entries will be added after individual review.
 | Mobile application projects | Preparing documentation |
 | Speech and translation studies | Preparing documentation |
 | Engineering and automation | Preparing documentation |
+| [Prediction Engineering Lab](research/prediction-engineering/README.md) | Personal study roadmap / exploratory research |
 
 Explore the [project index](projects/README.md) and [research index](research/README.md).
 
