@@ -1,0 +1,22 @@
+truth,transcript,detected,conflict,switch_failed,fixed,r16_port,short_allowlist,r16_outcome,prototype_outcome
+ko,네,,False,False,,,ko,hold,correct
+ko,예,,False,False,,,ko,hold,correct
+ko,응,,False,False,,,ko,hold,correct
+ko,아니요,,False,False,,ko,ko,correct,correct
+ko,감사합니다,,False,False,,ko,ko,correct,correct
+en,No,,False,False,,,,hold,hold
+en,OK,,False,False,,,,hold,hold
+ko,OK,,False,False,,,,hold,hold
+en,Yes,,False,False,,en,en,correct,correct
+ko,laser 출력 확인,,False,False,,,,hold,hold
+en,Korea 서울,,False,False,,,,hold,hold
+ko,50,,False,False,,,,hold,hold
+en,50,,False,False,,,,hold,hold
+ko,네,ko,False,False,,ko,ko,correct,correct
+ko,네,en,False,False,,en,,wrong,hold
+ko,감사합니다,en,False,False,,,,hold,hold
+ko,감사합니다,ko,True,False,,,,hold,hold
+ko,감사합니다,ko,False,True,,,,hold,hold
+en,Thank you,en,False,False,,en,en,correct,correct
+ko,감사합니다,en,False,True,ko,ko,ko,correct,correct
+en,No,,False,False,en,en,en,correct,correct
