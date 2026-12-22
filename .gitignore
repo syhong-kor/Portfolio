@@ -1,0 +1,22 @@
+# Local development and sensitive artifacts
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+local.properties
+*.apk
+*.aab
+*.log
+.DS_Store
+.idea/
+.gradle/
+build/
+testbuild/
+__pycache__/
+private/
+local-data/
